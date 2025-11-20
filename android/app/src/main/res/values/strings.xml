@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Exobrain</string>
+    <string name="app_subtitle">个人AI外脑</string>
+    
+    <!-- 通用 -->
+    <string name="loading">加载中...</string>
+    <string name="error">错误</string>
+    <string name="retry">重试</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确认</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="search">搜索</string>
+    
+    <!-- 认证 -->
+    <string name="login">登录</string>
+    <string name="register">注册</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="email">邮箱</string>
+    <string name="logout">退出登录</string>
+    
+    <!-- 导航 -->
+    <string name="dashboard">仪表盘</string>
+    <string name="notes">笔记</string>
+    <string name="reminders">提醒</string>
+    <string name="chat">AI聊天</string>
+    <string name="people">联系人</string>
+    <string name="settings">设置</string>
+    
+    <!-- 笔记 -->
+    <string name="create_note">新建笔记</string>
+    <string name="note_title">标题</string>
+    <string name="note_content">内容</string>
+    <string name="no_notes">暂无笔记</string>
+    
+    <!-- 提醒 -->
+    <string name="create_reminder">新建提醒</string>
+    <string name="reminder_text">提醒内容</string>
+    <string name="reminder_time">提醒时间</string>
+    <string name="no_reminders">暂无提醒</string>
+    
+    <!-- 错误消息 -->
+    <string name="error_network">网络错误，请检查网络连接</string>
+    <string name="error_unauthorized">未授权，请重新登录</string>
+    <string name="error_server">服务器错误</string>
+    
+    <!-- 文件夹 -->
+    <string name="folders">文件夹</string>
+    <string name="create_folder">新建文件夹</string>
+    <string name="folder_notes">文件夹笔记</string>
+    <string name="no_folder_notes">该文件夹下暂无笔记</string>
+    
+    <!-- 用户资料 -->
+    <string name="edit_profile">编辑资料</string>
+    <string name="profile">个人中心</string>
+    <string name="username_label">用户名</string>
+    <string name="email_label">邮箱</string>
+    <string name="profile_saved">资料已保存</string>
+    <string name="profile_saving">保存中...</string>
+    <string name="invalid_email">请输入有效的邮箱地址</string>
+    <string name="username_empty">用户名不能为空</string>
+    
+    <!-- 关于 -->
+    <string name="about">关于</string>
+    <string name="app_description">ExoBrain 是一个智能知识管理系统，帮助您更好地组织和管理个人信息、笔记、提醒和联系人。</string>
+    <string name="features">主要功能</string>
+    <string name="developer_info">开发者信息</string>
+    <string name="copyright">© 2024 ExoBrain. All rights reserved.</string>
+    <string name="version">版本 %1$s</string>
+    
+    <!-- 工作流 -->
+    <string name="workflows">工作流</string>
+    <string name="create_workflow">新建工作流</string>
+    <string name="edit_workflow">编辑工作流</string>
+    <string name="workflow_name">工作流名称</string>
+    <string name="workflow_description">描述（可选）</string>
+    <string name="workflow_definition">工作流定义（JSON）</string>
+    <string name="workflow_definition_hint">工作流定义需要是有效的JSON格式</string>
+    <string name="workflow_definition_error">工作流定义格式错误: %1$s</string>
+    <string name="enable_workflow">启用工作流</string>
+    
+    <!-- 建议 -->
+    <string name="suggestions">智能建议</string>
+    <string name="suggestion_preferences">建议偏好设置</string>
+    <string name="no_suggestions">暂无建议\n系统会根据您的使用情况生成个性化建议</string>
+    <string name="no_filtered_suggestions">没有符合条件的建议\n尝试调整筛选条件</string>
+    
+    <!-- 模式 -->
+    <string name="pattern_management">模式管理</string>
+    <string name="create_pattern">创建模式</string>
+    <string name="no_patterns">暂无自定义模式</string>
+    <string name="view_details">查看详情</string>
+    
+    <!-- 分析 -->
+    <string name="analytics">数据分析</string>
+    <string name="pattern_predictions">模式预测</string>
+    <string name="day">日</string>
+    <string name="week">周</string>
+    <string name="month">月</string>
+    <string name="refresh">刷新</string>
+    <string name="days">天数</string>
+    <string name="prediction_range">预测范围</string>
+    <string name="next_7_days">未来7天</string>
+    <string name="next_14_days">未来14天</string>
+    <string name="next_30_days">未来30天</string>
+    <string name="type">类型</string>
+    <string name="confidence">置信度</string>
+    <string name="frequency">频率</string>
+    <string name="last_seen">最后出现</string>
+    <string name="predicted_time">预测时间</string>
+    <string name="avg_interval">平均间隔</string>
+    <string name="accuracy_stats">准确度统计</string>
+    <string name="times">次</string>
+    <string name="days_unit">天</string>
+    
+    <!-- 通用对话框 -->
+    <string name="confirm_delete">确认删除</string>
+    <string name="delete_confirmation">确定要删除吗？此操作不可撤销。</string>
+    <string name="delete_confirmation_with_name">确定要删除「%1$s」吗？此操作不可撤销。</string>
+    
+    <!-- 其他常用 -->
+    <string name="close">关闭</string>
+    <string name="back">返回</string>
+    <string name="more">更多</string>
+    <string name="filter">筛选</string>
+    <string name="clear">清除</string>
+    <string name="all">全部</string>
+    <string name="enabled">启用</string>
+    <string name="disabled">禁用</string>
+</resources>

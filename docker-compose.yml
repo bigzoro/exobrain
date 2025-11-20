@@ -1,0 +1,17 @@
+version: '3.9'
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: exobrain-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: exobrain
+      MYSQL_DATABASE: exobrain
+      TZ: Asia/Taipei
+    ports: ["3306:3306"]
+    volumes:
+      - mysql_data:/var/lib/mysql
+  adminer:
+    image: adminer:4
+    restart: unless-stopped
+    ports: ["8081:8080"]
